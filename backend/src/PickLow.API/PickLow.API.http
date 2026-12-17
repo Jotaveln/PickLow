@@ -1,0 +1,6 @@
+@PickLow.API_HostAddress = http://localhost:5145
+
+GET {{PickLow.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
