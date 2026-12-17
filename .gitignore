@@ -1,0 +1,20 @@
+
+# Arquivos de compilação
+**/bin/
+**/obj/
+
+# Arquivos do Visual Studio
+.vs/
+*.user
+*.suo
+
+# Configurações locais
+appsettings.Development.json
+appsettings.Local.json
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
